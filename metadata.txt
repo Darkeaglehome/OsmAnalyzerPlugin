@@ -1,0 +1,11 @@
+[general]
+name=OSM Neighborhood Analysis
+qgisMinimumVersion=3.0
+description=Analyzes OSM data around specified coordinates and radius.
+version=1.0
+author=Antigravity
+email=antigravity@example.com
+about=This plugin analyzes residential, commercial, and social amenities in a specified area.
+tracker=
+repository=
+category=Vector

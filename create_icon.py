@@ -1,0 +1,6 @@
+import base64
+
+icon_b64 = b'iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAACPSURBVFhH7ZOxDcMwDEQ9Bbs1M7mbpTNnsmXSpA5gQkSBBx7aI1D/1xcSUpL82pMkdWZmK5gA2Qo2QLaCDZCtYANkK9gA2Qo2QLaCDZCtwJ5ztm/3+wTqG3g/X/d5AulBfQP323GfJ5Ae1Ddwvx33eQLpQX0D99txnyeQHtQ3cL8d93kC6bEWwAbIVrABshVsgGwFGyBbwQbIVrABshVsgGwFWwLpE391k8ZJbQAAAABJRU5ErkJggg=='
+
+with open(r"C:\Buffer_Analiz\OsmAnalyzerPlugin\icon.png", "wb") as f:
+    f.write(base64.b64decode(icon_b64))
